@@ -1,0 +1,11 @@
+{
+  "name": "StudentConnect",
+  "description": "Nền tảng kết nối Dating, Kết bạn và Học nhóm an toàn dành cho sinh viên Việt Nam.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
